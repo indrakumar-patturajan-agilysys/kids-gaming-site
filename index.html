@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Gaming Hub - Fun Games for Young Gamers</title>
+    <meta name="description" content="Discover amazing games for kids aged 10-15. Safe, fun, and educational gaming experiences.">
+    
+    <!-- Favicon will be populated by JavaScript from branding.json -->
+    <link rel="icon" id="site-favicon" href="" type="image/x-icon">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header" role="banner">
+        <nav class="nav" aria-label="Main navigation">
+            <div class="logo-container">
+                <img id="site-logo" src="" alt="Kids Gaming Hub Logo" class="logo">
+                <span id="org-name" class="org-name">Kids Gaming Hub</span>
+            </div>
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#games" class="nav-link">Games</a></li>
+                <li><a href="#countdown" class="nav-link">Events</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main" role="main">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to Kids Gaming Hub!</h1>
+                <p class="hero-tagline" id="site-tagline">Your gateway to amazing gaming adventures</p>
+                <div class="hero-actions">
+                    <button class="cta-button primary" onclick="scrollToGames()">Explore Games</button>
+                    <!-- TODO: student exercise - Add secondary CTA button -->
+                    <button class="cta-button secondary" onclick="scrollToSection('countdown')">View Events</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Section -->
+        <section class="countdown-section" id="countdown" aria-label="Special event countdown">
+            <h2 id="countdown-title">Next Big Game Release!</h2>
+            <div class="countdown" id="countdown-timer">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games Section -->
+        <section class="games-section" id="games">
+            <h2>Featured Games</h2>
+            <div class="games-filters">
+                <!-- TODO: student exercise - Add search and filter functionality -->
+                <div class="search-container">
+                    <input type="text" id="game-search" placeholder="Search games..." aria-label="Search games">
+                    <button type="button" onclick="searchGames()" aria-label="Search">🔍</button>
+                </div>
+                <div class="filter-container">
+                    <select id="difficulty-filter" aria-label="Filter by difficulty">
+                        <option value="">All Difficulties</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+                    <select id="category-filter" aria-label="Filter by category">
+                        <option value="">All Categories</option>
+                        <option value="Adventure">Adventure</option>
+                        <option value="Educational">Educational</option>
+                        <option value="Programming">Programming</option>
+                        <option value="Creative">Creative</option>
+                    </select>
+                </div>
+            </div>
+            <div class="games-container" id="games-container">
+                <!-- Games will be populated by JavaScript -->
+                <div class="loading" id="games-loading">Loading amazing games...</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="contact-info" id="contact-info">
+                    <!-- Contact information will be populated by JavaScript -->
+                </div>
+            </div>
+            <div class="footer-section">
+                <div class="social-links" id="social-links">
+                    <!-- Social media links will be populated by JavaScript -->
+                </div>
+            </div>
+            <div class="footer-section">
+                <div class="quick-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#games">Games</a></li>
+                        <li><a href="#countdown">Events</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 <span id="footer-org-name">Kids Gaming Hub</span>. All rights reserved.</p>
+                <p class="slogan" id="footer-slogan">Where Young Gamers Unite and Play!</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

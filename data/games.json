@@ -1,0 +1,92 @@
+{
+  "title": "HERE AND NOW AI - Gaming Hub",
+  "tagline": "Innovative AI-powered gaming experiences designed with passion for innovation",
+  "countdownTarget": "2025-12-25T00:00:00Z",
+  "countdownTitle": "AI Gaming Revolution Launch!",
+  "games": [
+    {
+      "id": 1,
+      "name": "AI Space Explorer",
+      "description": "Embark on an AI-guided intergalactic journey through mysterious planets and discover alien civilizations in this innovative educational adventure.",
+      "thumb": "https://via.placeholder.com/300x200/FFDF00/004040?text=AI+Space+Explorer",
+      "difficulty": "Easy",
+      "category": "Adventure",
+      "ageRange": "10-13",
+      "url": "https://example.com/ai-space-explorer",
+      "features": ["AI-Powered", "Educational", "Single Player", "3D Graphics"],
+      "rating": 4.5
+    },
+    {
+      "id": 2,
+      "name": "Smart Math Ninja",
+      "description": "AI-enhanced math training! Practice arithmetic with intelligent feedback while having fun in this adaptive educational game.",
+      "thumb": "https://via.placeholder.com/300x200/004040/FFDF00?text=Smart+Math+Ninja",
+      "difficulty": "Medium",
+      "category": "Educational",
+      "ageRange": "11-15",
+      "url": "https://example.com/smart-math-ninja",
+      "features": ["AI Adaptive", "Educational", "Time Challenge", "Personalized"],
+      "rating": 4.8
+    },
+    {
+      "id": 3,
+      "name": "EcoBot Warriors",
+      "description": "AI-powered environmental game. Learn about sustainability with intelligent virtual assistants guiding your eco-friendly decisions.",
+      "thumb": "https://via.placeholder.com/300x200/2ECC71/FFFFFF?text=EcoBot+Warriors",
+      "difficulty": "Medium",
+      "category": "Educational",
+      "ageRange": "12-15",
+      "url": "https://example.com/ecobot-warriors",
+      "features": ["AI Assistant", "Environmental", "Strategy", "Educational"],
+      "rating": 4.7
+    },
+    {
+      "id": 4,
+      "name": "AI Code Academy",
+      "description": "Learn programming with AI tutors! Interactive coding challenges with real-time AI feedback and personalized learning paths.",
+      "thumb": "https://via.placeholder.com/300x200/9B59B6/FFFFFF?text=AI+Code+Academy",
+      "difficulty": "Hard",
+      "category": "Programming",
+      "ageRange": "13-15",
+      "url": "https://example.com/ai-code-academy",
+      "features": ["AI Tutor", "Programming", "Interactive", "Personalized"],
+      "rating": 4.9
+    },
+    {
+      "id": 5,
+      "name": "Time Travel AI",
+      "description": "Experience history with AI companions! Travel through time with intelligent historical figures as your guides.",
+      "thumb": "https://via.placeholder.com/300x200/E67E22/FFFFFF?text=Time+Travel+AI",
+      "difficulty": "Easy",
+      "category": "Educational",
+      "ageRange": "10-14",
+      "url": "https://example.com/time-travel-ai",
+      "features": ["AI Companions", "Historical", "Time Travel", "Interactive"],
+      "rating": 4.6
+    },
+    {
+      "id": 6,
+      "name": "Creative AI Studio",
+      "description": "AI-assisted digital art creation! Express creativity with intelligent art suggestions and collaborative AI assistance.",
+      "thumb": "https://via.placeholder.com/300x200/F39C12/FFFFFF?text=Creative+AI+Studio",
+      "difficulty": "Easy",
+      "category": "Creative",
+      "ageRange": "10-15",
+      "url": "https://example.com/creative-ai-studio",
+      "features": ["AI Assistant", "Creative", "Art", "Collaborative"],
+      "rating": 4.8
+    }
+  ],
+  "categories": [
+    "Adventure",
+    "Educational", 
+    "Programming",
+    "Creative",
+    "Strategy"
+  ],
+  "difficultyLevels": [
+    "Easy",
+    "Medium", 
+    "Hard"
+  ]
+}
